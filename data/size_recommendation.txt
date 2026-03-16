@@ -1,0 +1,8 @@
+Height: 155-165cm, Weight: 75-95 jin, Recommended size: S
+Height: 160-170cm, Weight: 90-115 jin, Recommended size: M
+Height: 165-175cm, Weight: 115-135 jin, Recommended size: L
+Height: 170-178cm, Weight: 130-150 jin, Recommended size: XL
+Height: 175-182cm, Weight: 145-165 jin, Recommended size: 2XL
+Height: 178-185cm, Weight: 160-180 jin, Recommended size: 3XL
+Height: 180-190cm, Weight: 180-210 jin, Recommended size: 4XL
+Height: 190cm+, Weight: 210 jin+, Recommended size: 5XL
