@@ -16,7 +16,7 @@ max_split_char_number = 1000
 #
 similarity_threshold = 1
 
-# 模型配置
+# model configuration
 embedding_model_name = "text-embedding-3-small"
 chat_model_name = "gpt-4o-mini"
 api_key = ""  # input your api key here
